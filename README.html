@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cosmo Raider — README</title>
+  <style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #24292f;
+  background: #f6f8fa;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255,255,255,.96);
+  border-bottom: 1px solid #d8dee4;
+  padding: 10px 24px;
+  text-align: right;
+}
+nav a { color: #0969da; font-weight: 600; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 32px 48px;
+  background: #fff;
+  border: 1px solid #d8dee4;
+  border-radius: 6px;
+}
+img { max-width: 100%; height: auto; }
+a { color: #0969da; }
+a:hover { text-decoration: underline; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+th, td { border: 1px solid #d0d7de; padding: 8px 12px; }
+th { background: #f6f8fa; }
+hr { height: 1px; border: 0; background: #d8dee4; }
+blockquote { margin: 16px 0; padding: 0 16px; color: #57606a; border-left: 4px solid #d0d7de; }
+pre, code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+pre { overflow: auto; padding: 16px; background: #f6f8fa; border-radius: 6px; }
+code { padding: .2em .4em; background: #eff1f3; border-radius: 6px; }
+pre code { padding: 0; background: transparent; }
+@media (max-width: 700px) {
+  nav { padding: 8px 16px; }
+  main { margin: 0; padding: 20px 16px; border: 0; border-radius: 0; }
+  table { display: block; overflow-x: auto; }
+}
+</style>
+</head>
+<body>
+  <nav><a href="README.md">View Markdown README</a></nav>
+  <main>
+<div align="center">
+
+# ★ Cosmo Raider ★
+
+**A retro handheld space-shooter that runs in any web browser.**
+
+<img src="images/gameplay.gif" alt="Cosmo Raider gameplay: the cannon slides along the bottom row and shoots at a marching formation of red aliens" width="300">
+
+[▶ Watch the how-to video](images/cosmo-raider-how-to-play.mp4) · [View as HTML](README.html) · [Quick start](#quick-start) · [Controls](#controls) · [How to play](#how-to-play) · [Ways to use it](#ways-to-use-it)
+
+</div>
+
+<hr />
+<p>Cosmo Raider is styled after the red-glow VFD (vacuum fluorescent display) tabletop games of the late 1970s. It has a fixed 7 × 9 grid, faint "ghost" segments showing where sprites can appear, a 7-segment score readout and chunky yellow buttons.</p>
+<p>The whole game is <strong>one HTML file</strong>. There's nothing to install, no build step and no server code. It works with a keyboard on a computer or with touch on a phone or tablet.</p>
+<h2 id="contents">Contents</h2>
+<ol>
+<li><a href="#how-to-video">How-to video</a></li>
+<li><a href="#quick-start">Quick start</a></li>
+<li><a href="#controls">Controls</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#how-a-game-flows">How a game flows</a></li>
+<li><a href="#difficulty-pro-vs-am">Difficulty: PRO vs AM</a></li>
+<li><a href="#full-screen-and-mobile">Full screen and mobile</a></li>
+<li><a href="#ways-to-use-it">Ways to use it</a></li>
+<li><a href="#using-it-in-teaching">Using it in teaching</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
+<li><a href="#repository-layout">Repository layout</a></li>
+<li><a href="#technical-notes">Technical notes</a></li>
+</ol>
+<hr />
+<h2 id="how-to-video">How-to video</h2>
+<p><a href="images/cosmo-raider-how-to-play.mp4"><img alt="How-to video: click to play the one-minute guide" src="images/video-poster.jpg" /></a></p>
+<p><strong><a href="images/cosmo-raider-how-to-play.mp4">▶ Play the video</a></strong> (MP4, about 1 minute, with the game's sound effects)</p>
+<p>The video shows real gameplay with captions, in eight steps:</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Step</th>
+<th>What you'll see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Turn it on</td>
+<td>Flipping the ON/OFF switch</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Move your cannon</td>
+<td>The left and right arrow keys</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Fire!</td>
+<td>Shooting, one shot at a time</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Clear the wave</td>
+<td>The formation marching, bombs, shields</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Hit the mystery UFO</td>
+<td>Timing a bonus shot</td>
+</tr>
+<tr>
+<td>6</td>
+<td>PRO or AM?</td>
+<td>Changing the difficulty mid-game</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Lives and game over</td>
+<td>Losing lives, the HI score, restarting</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Full screen and sound</td>
+<td>The enlarged view and the mute button</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Tip for GitHub:</strong> GitHub doesn't play MP4 files from a repository inline, so the links above open the video file. For an inline player, edit this README on github.com, drag <code>cosmo-raider-how-to-play.mp4</code> into the editor, and GitHub will swap in a hosted video link.</p>
+</blockquote>
+<hr />
+<h2 id="quick-start">Quick start</h2>
+<p><img src="images/01-power-off.png" alt="The Cosmo Raider handheld switched off, with the ON/OFF switch on the right" width="280" align="right"></p>
+<ol>
+<li><strong>Open the game</strong> in a browser (see <a href="#ways-to-use-it">Ways to use it</a>).</li>
+<li><strong>Switch it on</strong> with the <strong>ON/OFF</strong> switch on the right of the device. It pulses until you use it. You can also press <strong>O</strong>.</li>
+<li><strong>Move</strong> with the yellow arrow keys (or <strong>←</strong> <strong>→</strong>) and <strong>fire</strong> with the <strong>FIRE</strong> button (or <strong>Space</strong>).</li>
+<li><strong>Destroy every alien</strong> before the formation reaches your row.</li>
+</ol>
+<blockquote>
+<p><strong>Sound:</strong> browsers block audio until you interact with the page, so the bleeps start after your first button press or key press.</p>
+</blockquote>
+<p><br clear="right"></p>
+<hr />
+<h2 id="controls">Controls</h2>
+<p><img alt="Annotated diagram of the Cosmo Raider controls" src="images/diagram-controls.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Keyboard</th>
+<th>On screen / touch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Move left</td>
+<td><strong>←</strong> or <strong>A</strong> (hold to keep moving)</td>
+<td>Left yellow arrow key</td>
+</tr>
+<tr>
+<td>Move right</td>
+<td><strong>→</strong> or <strong>D</strong> (hold to keep moving)</td>
+<td>Right yellow arrow key</td>
+</tr>
+<tr>
+<td>Fire</td>
+<td><strong>Space</strong>, <strong>↑</strong> or <strong>W</strong></td>
+<td><strong>FIRE</strong> button (bottom left)</td>
+</tr>
+<tr>
+<td>Restart after game over</td>
+<td><strong>Space</strong>, <strong>↑</strong> or <strong>W</strong></td>
+<td><strong>FIRE</strong> button, when it pulses</td>
+</tr>
+<tr>
+<td>Power on / off</td>
+<td><strong>O</strong></td>
+<td>ON/OFF switch (right)</td>
+</tr>
+<tr>
+<td>Difficulty PRO / AM</td>
+<td><strong>P</strong></td>
+<td>PRO/AM switch (left)</td>
+</tr>
+<tr>
+<td>Sound on / off</td>
+<td><strong>M</strong></td>
+<td><strong>SOUND</strong> button (bottom right)</td>
+</tr>
+<tr>
+<td>Full screen</td>
+<td><strong>F</strong></td>
+<td>Corner icon (top right of the page)</td>
+</tr>
+</tbody>
+</table>
+<p>A shortcut reminder appears under the device on computers with a mouse. It's hidden on touch devices.</p>
+<hr />
+<h2 id="how-to-play">How to play</h2>
+<p><img alt="Diagram of the 7 by 9 playfield, showing the UFO row, alien formation, shot, bomb, shields and cannon" src="images/diagram-playfield.png" /></p>
+<h3 id="the-rules">The rules</h3>
+<ul>
+<li><strong>Your cannon</strong> sits on the bottom row and moves one column at a time across 7 columns.</li>
+<li><strong>You get one shot at a time.</strong> You can't fire again until your shot hits something or leaves the top of the screen.</li>
+<li><strong>The alien formation</strong> marches side to side and drops a row each time it reaches an edge. The first wave has 2 rows of 4 aliens; every wave after that has 3 rows.</li>
+<li><strong>The formation speeds up</strong> as you thin it out, and each new wave starts faster than the last.</li>
+<li><strong>Aliens drop bombs</strong> (zig-zag shapes) from the lowest alien in a column. A bomb that hits your cannon costs a life.</li>
+<li><strong>Shots and bombs cancel each other out</strong> if they meet in the same square, so you can shoot bombs down.</li>
+<li><strong>Three shields</strong> sit just above your cannon. Each one absorbs 3 bomb hits, losing a segment per hit, and comes back at full strength every wave. Your own shots pass straight through them. If the aliens march down onto a shield, it's destroyed.</li>
+<li><strong>A mystery UFO</strong> sometimes flies across the top row. Hit it for bonus points.</li>
+<li><strong>Clear every alien</strong> to finish the wave. The shields flash and the next wave begins.</li>
+</ul>
+<h3 id="scoring">Scoring</h3>
+<table>
+<thead>
+<tr>
+<th>Target</th>
+<th>AM</th>
+<th>PRO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alien</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>UFO</td>
+<td>5</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<p>The display shows three digits, so the maximum score is <strong>999</strong>.</p>
+<h3 id="lives-and-game-over">Lives and game over</h3>
+<p><img src="images/03-game-over.png" alt="Game-over screen with the FIRE button glowing to restart" width="220" align="right"></p>
+<ul>
+<li>You start with <strong>3 lives</strong>, shown as the red bars to the right of the score.</li>
+<li>You lose a life each time a bomb hits you.</li>
+<li><strong>If the aliens reach your row, the game ends immediately</strong>, however many lives you have left.</li>
+<li>On the game-over screen your cannon blinks and the display switches between your <strong>SCORE</strong> and the <strong>HI</strong> (high score).</li>
+<li>When the <strong>FIRE</strong> button starts glowing, press it (or <strong>Space</strong>) to start a new game.</li>
+</ul>
+<p>Your best score is saved in your browser. It's kept per browser and per device, and it's lost if you clear site data or use a private window.</p>
+<p><br clear="right"></p>
+<hr />
+<h2 id="how-a-game-flows">How a game flows</h2>
+<p><img alt="Flowchart: power on, new wave, play, then wave cleared, hit by a bomb, or aliens reach row 9, leading to game over and restart" src="images/diagram-flow.png" /></p>
+<hr />
+<h2 id="difficulty-pro-vs-am">Difficulty: PRO vs AM</h2>
+<p>The switch on the left sets the difficulty. The game starts in <strong>AM</strong> (amateur), with the knob down.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>AM</th>
+<th>PRO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Formation speed</td>
+<td>Normal</td>
+<td>Faster</td>
+</tr>
+<tr>
+<td>Bomb speed</td>
+<td>Normal</td>
+<td>Faster</td>
+</tr>
+<tr>
+<td>Bombs on screen at once</td>
+<td>Up to 2</td>
+<td>Up to 3</td>
+</tr>
+<tr>
+<td>Chance of a bomb on each march step</td>
+<td>Lower</td>
+<td>Higher</td>
+</tr>
+<tr>
+<td>Points</td>
+<td>Standard</td>
+<td>Double</td>
+</tr>
+</tbody>
+</table>
+<p>You can change the switch mid-game. It takes effect straight away and doesn't restart the game.</p>
+<hr />
+<h2 id="full-screen-and-mobile">Full screen and mobile</h2>
+<table>
+<tr>
+<td align="center"><img src="images/04-full-screen.png" alt="Full-screen mode with the device enlarged on a dark background" width="260"><br><b>Full screen</b></td>
+<td align="center"><img src="images/05-mobile.png" alt="Cosmo Raider on a phone-sized screen" width="230"><br><b>On a phone</b></td>
+</tr>
+</table>
+
+<ul>
+<li>Tap the <strong>corner icon</strong> or press <strong>F</strong> to enlarge the game, and do the same again to exit.</li>
+<li>Where the browser allows it, the page goes properly full screen (and tries to lock phones to portrait). Where it doesn't (iPhone Safari, for example, or an embedded frame without permission), the device is enlarged to fill the window on a dark background instead.</li>
+<li>On touch screens, all the controls are on the device itself. The buttons react the moment you touch them and repeat while held.</li>
+</ul>
+<hr />
+<h2 id="ways-to-use-it">Ways to use it</h2>
+<p><img alt="Four ways to use Cosmo Raider: open directly, host on GitHub Pages, embed in Moodle or a docs site, play on a phone or tablet" src="images/diagram-usage.png" /></p>
+<h3 id="1-open-it-directly">1. Open it directly</h3>
+<ul>
+<li>Open the claude.ai artifact link, <strong>or</strong></li>
+<li>Download <code>index.html</code> and double-click it. It opens in your default browser and works offline (the label fonts fall back to system fonts without an internet connection).</li>
+</ul>
+<h3 id="2-host-it-on-github-pages">2. Host it on GitHub Pages</h3>
+<ol>
+<li>Create a new repository on GitHub, for example <code>cosmo-raider</code>.</li>
+<li>Upload <code>index.html</code> (plus this <code>README.md</code> and the <code>images/</code> folder, if you want the documentation too).</li>
+<li>Go to <strong>Settings → Pages</strong>.</li>
+<li>Under <strong>Build and deployment</strong>, choose <strong>Deploy from a branch</strong>, select <strong><code>main</code></strong> and <strong><code>/ (root)</code></strong>, then click <strong>Save</strong>.</li>
+<li>After a minute or so the game is live at:</li>
+</ol>
+<p><code>https://&lt;your-username&gt;.github.io/cosmo-raider/</code></p>
+<h3 id="3-embed-it-in-moodle-or-a-docs-site">3. Embed it in Moodle or a docs site</h3>
+<p>First host the game (option 2) so it has a URL. Then paste this snippet where you want it to appear:</p>
+<pre><code class="language-html">&lt;iframe
+  src=&quot;https://&lt;your-username&gt;.github.io/cosmo-raider/&quot;
+  title=&quot;Cosmo Raider&quot;
+  width=&quot;440&quot; height=&quot;860&quot;
+  style=&quot;border:0; max-width:100%;&quot;
+  allow=&quot;fullscreen&quot;&gt;
+&lt;/iframe&gt;
+</code></pre>
+<ul>
+<li><strong>Moodle:</strong> add a <strong>Page</strong> (or a <strong>Text and media area</strong> / Label), open the editor's <strong>Source code</strong> view (<code>&lt;/&gt;</code>), paste the snippet and save. If the iframe disappears when you save, your site may only allow embedded content from trusted users, so ask your Moodle administrator.</li>
+<li><strong>Just the Docs / Jekyll / any Markdown site:</strong> paste the snippet straight into the page's <code>.md</code> file. Raw HTML is allowed.</li>
+<li><strong>Sizing:</strong> the device scales down to fit smaller frames. 440 × 860 shows it at full size. Use a smaller height (around 640) for a more compact embed.</li>
+<li><strong>Full screen:</strong> keep <code>allow="fullscreen"</code> so the corner icon can use real full screen. Without it, the game falls back to its enlarged layout.</li>
+<li><strong>Keyboard:</strong> players need to click or tap the game once so the frame receives their key presses.</li>
+</ul>
+<h3 id="4-play-on-a-phone-or-tablet">4. Play on a phone or tablet</h3>
+<ol>
+<li>Open the game's URL in Safari or Chrome.</li>
+<li>Tap the corner icon for full screen.</li>
+<li>Optional: use <strong>Share → Add to Home Screen</strong> (iOS) or <strong>⋮ → Add to Home screen</strong> (Android) for one-tap access.</li>
+</ol>
+<hr />
+<h2 id="using-it-in-teaching">Using it in teaching</h2>
+<p>A few ideas for using the game with students:</p>
+<ul>
+<li><strong>A warm-up or reward activity:</strong> embed it on a course page and run a "beat the HI score" challenge.</li>
+<li><strong>A code-reading exercise:</strong> the whole game is about 600 readable lines in one file. Students can trace how it uses a game loop (<code>requestAnimationFrame</code>), a simple state machine (<code>play</code> → <code>dying</code> → <code>wave</code> → <code>over</code>), canvas drawing, Web Audio sound generation and pointer/keyboard input.</li>
+<li><strong>A starter project to modify:</strong> students can change the colours, the sprites (they're drawn from text grids such as <code>"..XXX.."</code>), the scoring or the difficulty, and then publish their version to GitHub Pages.</li>
+<li><strong>A UX discussion piece:</strong> compare skeuomorphic hardware controls with standard web UI, and look at touch target sizes, feedback and the hint bar.</li>
+</ul>
+<hr />
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No sound</td>
+<td>Press any button first, since browsers block audio until you interact. Check the <strong>SOUND</strong> light is red and your device isn't muted.</td>
+</tr>
+<tr>
+<td>Keys don't do anything</td>
+<td>Click or tap the game once, especially when it's embedded in another page. Make sure the game is switched <strong>ON</strong>.</td>
+</tr>
+<tr>
+<td>Full screen just makes it bigger</td>
+<td>That's the fallback layout, used on iPhone Safari or when an iframe lacks <code>allow="fullscreen"</code>. It plays the same.</td>
+</tr>
+<tr>
+<td>High score has gone</td>
+<td>It's stored in the browser, so it's lost after clearing site data or in a private window, and it doesn't carry over between devices.</td>
+</tr>
+<tr>
+<td>Iframe vanishes in Moodle</td>
+<td>Your site filters embedded content, so ask an administrator. Or link to the game's URL instead.</td>
+</tr>
+<tr>
+<td>Fonts look different</td>
+<td>The label fonts load from Google Fonts. Offline, system fonts are used instead and the game is unaffected.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="repository-layout">Repository layout</h2>
+<pre><code>cosmo-raider/
+├── index.html                          ← the game (everything in one file)
+├── README.md                           ← this guide
+└── images/
+    ├── gameplay.gif                    ← animated preview at the top
+    ├── cosmo-raider-how-to-play.mp4    ← captioned how-to video
+    ├── video-poster.jpg                ← video thumbnail
+    ├── diagram-controls.png            ← annotated controls
+    ├── diagram-playfield.png           ← playfield explained
+    ├── diagram-flow.png                ← game flowchart
+    ├── diagram-usage.png               ← ways to use it
+    ├── 01-power-off.png                ← screenshots…
+    ├── 02-playing.png
+    ├── 03-game-over.png
+    ├── 04-full-screen.png
+    └── 05-mobile.png
+</code></pre>
+<hr />
+<h2 id="technical-notes">Technical notes</h2>
+<ul>
+<li><strong>Single file:</strong> HTML, CSS and JavaScript all live in <code>index.html</code>. The game is drawn on <code>&lt;canvas&gt;</code>, and sound effects are generated live with the Web Audio API, so there are no image or audio assets.</li>
+<li><strong>Dependencies:</strong> none apart from two Google Fonts (<em>Archivo Black</em> and <em>Barlow Condensed</em>) for the device labels.</li>
+<li><strong>Responsive:</strong> the device scales to fit the screen's width and height, and the canvas renders at your screen's pixel density.</li>
+<li><strong>Input:</strong> pointer events for touch and mouse (with hold-to-repeat on the arrow keys), plus keyboard shortcuts.</li>
+<li><strong>Storage:</strong> the high score is kept in <code>localStorage</code> under the key <code>cosmoRaiderHi</code>.</li>
+<li><strong>Artwork:</strong> all sprites (aliens, cannon, UFO, explosion) are original pixel designs defined as text grids in the script.</li>
+</ul>
+  </main>
+</body>
+</html>

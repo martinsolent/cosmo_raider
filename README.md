@@ -6,7 +6,7 @@
 
 <img src="images/gameplay.gif" alt="Cosmo Raider gameplay: the cannon slides along the bottom row and shoots at a marching formation of red aliens" width="300">
 
-[▶ Watch the how-to video](images/cosmo-raider-how-to-play.mp4) · [Quick start](#quick-start) · [Controls](#controls) · [How to play](#how-to-play) · [Ways to use it](#ways-to-use-it)
+[▶ Watch the how-to video](images/cosmo-raider-how-to-play.mp4) · [View as HTML](README.html) · [Quick start](#quick-start) · [Controls](#controls) · [How to play](#how-to-play) · [Ways to use it](#ways-to-use-it)
 
 </div>
 
