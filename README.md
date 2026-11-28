@@ -4,6 +4,8 @@
 
 **A retro handheld space-shooter that runs in any web browser.**
 
+<img src="images/gameplay.gif" alt="Cosmo Raider gameplay: the cannon slides along the bottom row, shooting at a marching formation of red aliens while dodging their bombs" width="300">
+
 **[▶ Play the game](https://martinsolent.github.io/cosmo_raider/)** · [Watch the how-to video](https://martinsolent.github.io/cosmo_raider/README.html) · [View as HTML](https://martinsolent.github.io/cosmo_raider/README.html) · [Quick start](#quick-start) · [Controls](#controls) · [How to play](#how-to-play) · [Ways to use it](#ways-to-use-it)
 
 </div>
@@ -221,7 +223,9 @@ cosmo_raider/
 ├── index.html                    ← the game (everything in one file)
 ├── README.md                     ← this guide
 ├── README.html                   ← this guide as a web page, with the video embedded
-└── cosmo-raider-how-to-play.mp4  ← captioned how-to video
+├── cosmo-raider-how-to-play.mp4  ← captioned how-to video
+└── images/
+    └── gameplay.gif              ← animated gameplay preview
 ```
 
 ---
