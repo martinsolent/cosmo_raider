@@ -4,7 +4,7 @@
 
 **A retro handheld space-shooter that runs in any web browser.**
 
-**[▶ Play the game](https://martinsolent.github.io/cosmo_raider/)** · [Watch the how-to video](cosmo-raider-how-to-play.mp4) · [View as HTML](https://martinsolent.github.io/cosmo_raider/README.html) · [Quick start](#quick-start) · [Controls](#controls) · [How to play](#how-to-play) · [Ways to use it](#ways-to-use-it)
+**[▶ Play the game](https://martinsolent.github.io/cosmo_raider/)** · [Watch the how-to video](https://martinsolent.github.io/cosmo_raider/README.html) · [View as HTML](https://martinsolent.github.io/cosmo_raider/README.html) · [Quick start](#quick-start) · [Controls](#controls) · [How to play](#how-to-play) · [Ways to use it](#ways-to-use-it)
 
 </div>
 
@@ -33,7 +33,7 @@ The whole game is **one HTML file**. There's nothing to install, no build step a
 
 ## How-to video
 
-**[▶ Play the video](cosmo-raider-how-to-play.mp4)** (MP4, about 1 minute, with the game's sound effects), or watch it embedded at the top of the [HTML version of this guide](https://martinsolent.github.io/cosmo_raider/README.html).
+Watch the one-minute video (with the game's sound effects) at the top of the **[HTML version of this guide](https://martinsolent.github.io/cosmo_raider/README.html)**.
 
 The video shows real gameplay with captions, in eight steps:
 
@@ -48,7 +48,7 @@ The video shows real gameplay with captions, in eight steps:
 | 7 | Lives and game over | Losing lives, the HI score, restarting |
 | 8 | Full screen and sound | The enlarged view and the mute button |
 
-> **Tip for GitHub:** GitHub doesn't play MP4 files from a repository inline, so the link above opens the video file. For an inline player, edit this README on github.com, drag `cosmo-raider-how-to-play.mp4` into the editor, and GitHub will swap in a hosted video link.
+> **Tip for GitHub:** GitHub can't play an MP4 from the repository inside this page, which is why the video lives in the HTML version. For a player here as well, edit this README on github.com, drag `cosmo-raider-how-to-play.mp4` into the editor, and GitHub will swap in a hosted video link.
 
 ---
 
