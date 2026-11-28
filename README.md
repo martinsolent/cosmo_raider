@@ -4,9 +4,7 @@
 
 **A retro handheld space-shooter that runs in any web browser.**
 
-<img src="images/gameplay.gif" alt="Cosmo Raider gameplay: the cannon slides along the bottom row and shoots at a marching formation of red aliens" width="300">
-
-[▶ Watch the how-to video](images/cosmo-raider-how-to-play.mp4) · [View as HTML](README.html) · [Quick start](#quick-start) · [Controls](#controls) · [How to play](#how-to-play) · [Ways to use it](#ways-to-use-it)
+**[▶ Play the game](https://martinsolent.github.io/cosmo_raider/)** · [Watch the how-to video](cosmo-raider-how-to-play.mp4) · [View as HTML](https://martinsolent.github.io/cosmo_raider/README.html) · [Quick start](#quick-start) · [Controls](#controls) · [How to play](#how-to-play) · [Ways to use it](#ways-to-use-it)
 
 </div>
 
@@ -35,9 +33,7 @@ The whole game is **one HTML file**. There's nothing to install, no build step a
 
 ## How-to video
 
-[![How-to video: click to play the one-minute guide](images/video-poster.jpg)](images/cosmo-raider-how-to-play.mp4)
-
-**[▶ Play the video](images/cosmo-raider-how-to-play.mp4)** (MP4, about 1 minute, with the game's sound effects)
+**[▶ Play the video](cosmo-raider-how-to-play.mp4)** (MP4, about 1 minute, with the game's sound effects), or watch it embedded at the top of the [HTML version of this guide](https://martinsolent.github.io/cosmo_raider/README.html).
 
 The video shows real gameplay with captions, in eight steps:
 
@@ -52,13 +48,11 @@ The video shows real gameplay with captions, in eight steps:
 | 7 | Lives and game over | Losing lives, the HI score, restarting |
 | 8 | Full screen and sound | The enlarged view and the mute button |
 
-> **Tip for GitHub:** GitHub doesn't play MP4 files from a repository inline, so the links above open the video file. For an inline player, edit this README on github.com, drag `cosmo-raider-how-to-play.mp4` into the editor, and GitHub will swap in a hosted video link.
+> **Tip for GitHub:** GitHub doesn't play MP4 files from a repository inline, so the link above opens the video file. For an inline player, edit this README on github.com, drag `cosmo-raider-how-to-play.mp4` into the editor, and GitHub will swap in a hosted video link.
 
 ---
 
 ## Quick start
-
-<img src="images/01-power-off.png" alt="The Cosmo Raider handheld switched off, with the ON/OFF switch on the right" width="280" align="right">
 
 1. **Open the game** in a browser (see [Ways to use it](#ways-to-use-it)).
 2. **Switch it on** with the **ON/OFF** switch on the right of the device. It pulses until you use it. You can also press **O**.
@@ -67,13 +61,9 @@ The video shows real gameplay with captions, in eight steps:
 
 > **Sound:** browsers block audio until you interact with the page, so the bleeps start after your first button press or key press.
 
-<br clear="right">
-
 ---
 
 ## Controls
-
-![Annotated diagram of the Cosmo Raider controls](images/diagram-controls.png)
 
 | Action | Keyboard | On screen / touch |
 |---|---|---|
@@ -91,8 +81,6 @@ A shortcut reminder appears under the device on computers with a mouse. It's hid
 ---
 
 ## How to play
-
-![Diagram of the 7 by 9 playfield, showing the UFO row, alien formation, shot, bomb, shields and cannon](images/diagram-playfield.png)
 
 ### The rules
 
@@ -117,8 +105,6 @@ The display shows three digits, so the maximum score is **999**.
 
 ### Lives and game over
 
-<img src="images/03-game-over.png" alt="Game-over screen with the FIRE button glowing to restart" width="220" align="right">
-
 - You start with **3 lives**, shown as the red bars to the right of the score.
 - You lose a life each time a bomb hits you.
 - **If the aliens reach your row, the game ends immediately**, however many lives you have left.
@@ -127,13 +113,9 @@ The display shows three digits, so the maximum score is **999**.
 
 Your best score is saved in your browser. It's kept per browser and per device, and it's lost if you clear site data or use a private window.
 
-<br clear="right">
-
 ---
 
 ## How a game flows
-
-![Flowchart: power on, new wave, play, then wave cleared, hit by a bomb, or aliens reach row 9, leading to game over and restart](images/diagram-flow.png)
 
 ---
 
@@ -155,13 +137,6 @@ You can change the switch mid-game. It takes effect straight away and doesn't re
 
 ## Full screen and mobile
 
-<table>
-<tr>
-<td align="center"><img src="images/04-full-screen.png" alt="Full-screen mode with the device enlarged on a dark background" width="260"><br><b>Full screen</b></td>
-<td align="center"><img src="images/05-mobile.png" alt="Cosmo Raider on a phone-sized screen" width="230"><br><b>On a phone</b></td>
-</tr>
-</table>
-
 - Tap the **corner icon** or press **F** to enlarge the game, and do the same again to exit.
 - Where the browser allows it, the page goes properly full screen (and tries to lock phones to portrait). Where it doesn't (iPhone Safari, for example, or an embedded frame without permission), the device is enlarged to fill the window on a dark background instead.
 - On touch screens, all the controls are on the device itself. The buttons react the moment you touch them and repeat while held.
@@ -170,17 +145,15 @@ You can change the switch mid-game. It takes effect straight away and doesn't re
 
 ## Ways to use it
 
-![Four ways to use Cosmo Raider: open directly, host on GitHub Pages, embed in Moodle or a docs site, play on a phone or tablet](images/diagram-usage.png)
-
 ### 1. Open it directly
 
-- Open the claude.ai artifact link, **or**
+- Play it online at <https://martinsolent.github.io/cosmo_raider/>, **or**
 - Download `index.html` and double-click it. It opens in your default browser and works offline (the label fonts fall back to system fonts without an internet connection).
 
 ### 2. Host it on GitHub Pages
 
 1. Create a new repository on GitHub, for example `cosmo-raider`.
-2. Upload `index.html` (plus this `README.md` and the `images/` folder, if you want the documentation too).
+2. Upload `index.html` (plus `README.md`, `README.html` and the how-to video, if you want the documentation too).
 3. Go to **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**, select **`main`** and **`/ (root)`**, then click **Save**.
 5. After a minute or so the game is live at:
@@ -244,22 +217,11 @@ A few ideas for using the game with students:
 ## Repository layout
 
 ```
-cosmo-raider/
-├── index.html                          ← the game (everything in one file)
-├── README.md                           ← this guide
-└── images/
-    ├── gameplay.gif                    ← animated preview at the top
-    ├── cosmo-raider-how-to-play.mp4    ← captioned how-to video
-    ├── video-poster.jpg                ← video thumbnail
-    ├── diagram-controls.png            ← annotated controls
-    ├── diagram-playfield.png           ← playfield explained
-    ├── diagram-flow.png                ← game flowchart
-    ├── diagram-usage.png               ← ways to use it
-    ├── 01-power-off.png                ← screenshots…
-    ├── 02-playing.png
-    ├── 03-game-over.png
-    ├── 04-full-screen.png
-    └── 05-mobile.png
+cosmo_raider/
+├── index.html                    ← the game (everything in one file)
+├── README.md                     ← this guide
+├── README.html                   ← this guide as a web page, with the video embedded
+└── cosmo-raider-how-to-play.mp4  ← captioned how-to video
 ```
 
 ---
