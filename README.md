@@ -238,3 +238,11 @@ cosmo_raider/
 - **Input:** pointer events for touch and mouse (with hold-to-repeat on the arrow keys), plus keyboard shortcuts.
 - **Storage:** the high score is kept in `localStorage` under the key `cosmoRaiderHi`.
 - **Artwork:** all sprites (aliens, cannon, UFO, explosion) are original pixel designs defined as text grids in the script.
+
+---
+
+## Licence
+
+Cosmo Raider is © 2026 Martin Reid and released under the [MIT Licence](LICENSE). You're welcome to use, change and share it, as long as you keep the copyright and licence notice.
+
+The device labels use the Archivo Black and Barlow Condensed fonts, loaded from Google Fonts and covered by their own licences.
